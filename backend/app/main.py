@@ -4,6 +4,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.core.config import get_settings
+from app.modules.document.router import router as document_router
 from app.modules.workspace.router import router as workspace_router
 
 
@@ -33,6 +34,7 @@ def create_app() -> FastAPI:
         return {"status": "ok"}
 
     app.include_router(workspace_router)
+    app.include_router(document_router)
     return app
 
 

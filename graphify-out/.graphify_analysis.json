@@ -1,0 +1,395 @@
+{
+  "communities": {
+    "0": [
+      "backend_app_core_repository",
+      "backend_app_core_repository_rationale_1",
+      "backend_app_modules_workspace_models",
+      "backend_app_modules_workspace_models_memberroleupdate",
+      "backend_app_modules_workspace_models_memberupsert",
+      "backend_app_modules_workspace_models_rationale_1",
+      "backend_app_modules_workspace_models_rationale_10",
+      "backend_app_modules_workspace_models_rationale_17",
+      "backend_app_modules_workspace_models_rationale_46",
+      "backend_app_modules_workspace_models_rationale_64",
+      "backend_app_modules_workspace_models_rationale_76",
+      "backend_app_modules_workspace_models_rationale_88",
+      "backend_app_modules_workspace_models_workspace",
+      "backend_app_modules_workspace_models_workspacecreate",
+      "backend_app_modules_workspace_models_workspacemember",
+      "backend_app_modules_workspace_models_workspacerole",
+      "backend_app_modules_workspace_router",
+      "backend_app_modules_workspace_router_add_member",
+      "backend_app_modules_workspace_router_create_workspace",
+      "backend_app_modules_workspace_router_delete_member",
+      "backend_app_modules_workspace_router_get_workspace_service",
+      "backend_app_modules_workspace_router_list_members",
+      "backend_app_modules_workspace_router_list_workspaces",
+      "backend_app_modules_workspace_router_py_depends",
+      "backend_app_modules_workspace_router_py_workspace",
+      "backend_app_modules_workspace_router_py_workspacemember",
+      "backend_app_modules_workspace_router_rationale_1",
+      "backend_app_modules_workspace_router_rationale_107",
+      "backend_app_modules_workspace_router_rationale_127",
+      "backend_app_modules_workspace_router_rationale_17",
+      "backend_app_modules_workspace_router_rationale_34",
+      "backend_app_modules_workspace_router_rationale_52",
+      "backend_app_modules_workspace_router_rationale_69",
+      "backend_app_modules_workspace_router_rationale_87",
+      "backend_app_modules_workspace_router_update_member",
+      "backend_app_modules_workspace_service",
+      "backend_app_modules_workspace_service_rationale_1",
+      "backend_app_modules_workspace_service_rationale_10",
+      "backend_app_modules_workspace_service_workspaceservice",
+      "basemodel",
+      "delete",
+      "enum",
+      "get",
+      "patch",
+      "post",
+      "response",
+      "str"
+    ],
+    "1": [
+      "frontend_tsconfig",
+      "frontend_tsconfig_compileroptions",
+      "frontend_tsconfig_compileroptions_allowjs",
+      "frontend_tsconfig_compileroptions_baseurl",
+      "frontend_tsconfig_compileroptions_esmoduleinterop",
+      "frontend_tsconfig_compileroptions_incremental",
+      "frontend_tsconfig_compileroptions_isolatedmodules",
+      "frontend_tsconfig_compileroptions_jsx",
+      "frontend_tsconfig_compileroptions_lib",
+      "frontend_tsconfig_compileroptions_module",
+      "frontend_tsconfig_compileroptions_moduleresolution",
+      "frontend_tsconfig_compileroptions_noemit",
+      "frontend_tsconfig_compileroptions_paths",
+      "frontend_tsconfig_compileroptions_plugins",
+      "frontend_tsconfig_compileroptions_resolvejsonmodule",
+      "frontend_tsconfig_compileroptions_skiplibcheck",
+      "frontend_tsconfig_compileroptions_strict",
+      "frontend_tsconfig_compileroptions_target",
+      "frontend_tsconfig_exclude",
+      "frontend_tsconfig_include",
+      "ref_dom",
+      "ref_dom_iterable",
+      "ref_esnext",
+      "ref_next_env_d_ts",
+      "ref_next_types_ts",
+      "ref_node_modules",
+      "ref_ts",
+      "ref_tsx"
+    ],
+    "2": [
+      "asyncio",
+      "backend_app_core_config",
+      "backend_app_core_config_get_settings",
+      "backend_app_core_config_rationale_1",
+      "backend_app_core_config_rationale_26",
+      "backend_app_core_config_rationale_9",
+      "backend_app_core_config_settings",
+      "backend_app_core_security",
+      "backend_app_core_security_rationale_1",
+      "backend_app_main",
+      "backend_app_main_create_app",
+      "backend_app_main_rationale_1",
+      "backend_app_main_rationale_11",
+      "backend_tests_test_workspace",
+      "backend_tests_test_workspace_rationale_1",
+      "backend_tests_test_workspace_rationale_12",
+      "backend_tests_test_workspace_rationale_19",
+      "backend_tests_test_workspace_rationale_32",
+      "backend_tests_test_workspace_rationale_46",
+      "backend_tests_test_workspace_reset_repository",
+      "backend_tests_test_workspace_test_health_and_workspace_creation_listing",
+      "backend_tests_test_workspace_test_member_management_requires_owner",
+      "backend_tests_test_workspace_test_owner_and_invalid_requests_are_protected",
+      "basesettings",
+      "fastapi",
+      "fixture"
+    ],
+    "3": [
+      "backend_app_core_repository_inmemoryrepository",
+      "backend_app_core_repository_inmemoryrepository_create_workspace",
+      "backend_app_core_repository_inmemoryrepository_get_role",
+      "backend_app_core_repository_inmemoryrepository_get_workspace",
+      "backend_app_core_repository_inmemoryrepository_init",
+      "backend_app_core_repository_inmemoryrepository_list_members",
+      "backend_app_core_repository_inmemoryrepository_list_workspaces",
+      "backend_app_core_repository_inmemoryrepository_remove_member",
+      "backend_app_core_repository_inmemoryrepository_set_member",
+      "backend_app_core_repository_py_workspace",
+      "backend_app_core_repository_py_workspacemember",
+      "backend_app_core_repository_rationale_100",
+      "backend_app_core_repository_rationale_11",
+      "backend_app_core_repository_rationale_14",
+      "backend_app_core_repository_rationale_19",
+      "backend_app_core_repository_rationale_37",
+      "backend_app_core_repository_rationale_52",
+      "backend_app_core_repository_rationale_63",
+      "backend_app_core_repository_rationale_75",
+      "backend_app_core_repository_rationale_86",
+      "backend_app_modules_workspace_service_rationale_13",
+      "backend_app_modules_workspace_service_workspaceservice_init",
+      "workspacerole"
+    ],
+    "4": [
+      "frontend_package_devdependencies",
+      "frontend_package_devdependencies_jsdom",
+      "frontend_package_devdependencies_playwright_test",
+      "frontend_package_devdependencies_testing_library_jest_dom",
+      "frontend_package_devdependencies_testing_library_react",
+      "frontend_package_devdependencies_types_node",
+      "frontend_package_devdependencies_types_react",
+      "frontend_package_devdependencies_types_react_dom",
+      "frontend_package_devdependencies_typescript",
+      "frontend_package_devdependencies_vite_tsconfig_paths",
+      "frontend_package_devdependencies_vitest",
+      "jsdom",
+      "playwright_test",
+      "testing_library_jest_dom",
+      "testing_library_react",
+      "types_node",
+      "types_react",
+      "types_react_dom",
+      "typescript",
+      "vite_tsconfig_paths",
+      "vitest"
+    ],
+    "5": [
+      "frontend_app_workspaces_page",
+      "frontend_app_workspaces_page_workspacespage",
+      "frontend_components_common_appshell",
+      "frontend_components_common_appshell_appshell",
+      "frontend_components_common_button",
+      "frontend_components_common_button_button",
+      "frontend_components_common_button_buttonprops",
+      "frontend_components_common_button_variants",
+      "frontend_components_workspaces_workspacemanager",
+      "frontend_components_workspaces_workspacemanager_workspacemanager",
+      "frontend_lib_clientapi",
+      "frontend_lib_clientapi_createworkspace",
+      "frontend_lib_clientapi_listworkspaces",
+      "frontend_lib_clientapi_request",
+      "frontend_tests_workspace_manager_test",
+      "frontend_types_workspace",
+      "frontend_types_workspace_workspace",
+      "frontend_types_workspace_workspacemember",
+      "frontend_types_workspace_workspacerole"
+    ],
+    "6": [
+      "frontend_package",
+      "frontend_package_dependencies",
+      "frontend_package_dependencies_next",
+      "frontend_package_dependencies_react",
+      "frontend_package_dependencies_react_dom",
+      "frontend_package_name",
+      "frontend_package_private",
+      "frontend_package_scripts",
+      "frontend_package_scripts_build",
+      "frontend_package_scripts_dev",
+      "frontend_package_scripts_test",
+      "frontend_package_version",
+      "next",
+      "react",
+      "react_dom"
+    ],
+    "7": [
+      "backend_app_core_deps",
+      "backend_app_core_deps_get_repository",
+      "backend_app_core_deps_py_depends",
+      "backend_app_core_deps_py_workspace",
+      "backend_app_core_deps_rationale_1",
+      "backend_app_core_deps_rationale_13",
+      "backend_app_core_deps_rationale_26",
+      "backend_app_core_deps_rationale_50",
+      "backend_app_core_deps_require_workspace_member",
+      "backend_app_core_deps_require_workspace_owner",
+      "backend_app_core_security_get_current_user_id",
+      "backend_app_core_security_rationale_14",
+      "header",
+      "path"
+    ],
+    "8": [
+      "backend_app_modules_workspace_service_py_workspace",
+      "backend_app_modules_workspace_service_py_workspacemember",
+      "backend_app_modules_workspace_service_rationale_21",
+      "backend_app_modules_workspace_service_rationale_33",
+      "backend_app_modules_workspace_service_rationale_44",
+      "backend_app_modules_workspace_service_rationale_55",
+      "backend_app_modules_workspace_service_rationale_72",
+      "backend_app_modules_workspace_service_workspaceservice_create",
+      "backend_app_modules_workspace_service_workspaceservice_list_for_user",
+      "backend_app_modules_workspace_service_workspaceservice_list_members",
+      "backend_app_modules_workspace_service_workspaceservice_remove_member",
+      "backend_app_modules_workspace_service_workspaceservice_upsert_member"
+    ],
+    "9": [
+      "frontend_app_api_workspaces_route",
+      "frontend_app_api_workspaces_route_get",
+      "frontend_app_api_workspaces_route_post",
+      "frontend_lib_apiclient",
+      "frontend_lib_apiclient_proxyworkspaces"
+    ],
+    "10": [
+      "backend_app_modules_workspace_models_rationale_28",
+      "backend_app_modules_workspace_models_workspacecreate_normalize_name",
+      "field_validator"
+    ],
+    "11": [
+      "frontend_app_layout",
+      "frontend_app_layout_metadata",
+      "frontend_app_layout_rootlayout"
+    ],
+    "12": [
+      "backend_app_init",
+      "backend_app_init_rationale_1"
+    ],
+    "13": [
+      "frontend_app_page",
+      "frontend_app_page_home"
+    ],
+    "14": [
+      "frontend_next_config",
+      "frontend_next_config_nextconfig"
+    ],
+    "15": [
+      "frontend_next_env_d",
+      "frontend_next_env_d_rationale_4"
+    ],
+    "16": [
+      "frontend_vitest_config"
+    ]
+  },
+  "cohesion": {
+    "0": 0.08973172987974098,
+    "1": 0.07142857142857142,
+    "2": 0.1076923076923077,
+    "3": 0.10276679841897234,
+    "4": 0.09523809523809523,
+    "5": 0.17543859649122806,
+    "6": 0.13333333333333333,
+    "7": 0.21978021978021978,
+    "8": 0.16666666666666666,
+    "9": 0.7,
+    "10": 0.6666666666666666,
+    "11": 0.6666666666666666,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0
+  },
+  "gods": [
+    {
+      "id": "backend_app_core_repository_inmemoryrepository",
+      "label": "InMemoryRepository",
+      "degree": 22
+    },
+    {
+      "id": "backend_app_modules_workspace_service_workspaceservice",
+      "label": "WorkspaceService",
+      "degree": 21
+    },
+    {
+      "id": "frontend_tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "degree": 17
+    },
+    {
+      "id": "backend_app_core_deps_require_workspace_owner",
+      "label": "require_workspace_owner()",
+      "degree": 12
+    },
+    {
+      "id": "backend_app_modules_workspace_router_get_workspace_service",
+      "label": "get_workspace_service()",
+      "degree": 12
+    },
+    {
+      "id": "backend_app_core_deps_require_workspace_member",
+      "label": "require_workspace_member()",
+      "degree": 11
+    },
+    {
+      "id": "backend_app_modules_workspace_router_update_member",
+      "label": "update_member()",
+      "degree": 11
+    },
+    {
+      "id": "backend_app_core_security_get_current_user_id",
+      "label": "get_current_user_id()",
+      "degree": 10
+    },
+    {
+      "id": "backend_app_modules_workspace_router_add_member",
+      "label": "add_member()",
+      "degree": 10
+    },
+    {
+      "id": "backend_app_modules_workspace_models_workspacerole",
+      "label": "WorkspaceRole",
+      "degree": 9
+    }
+  ],
+  "surprises": [
+    {
+      "source": "InMemoryRepository",
+      "target": "Workspace",
+      "source_files": [
+        "backend/app/core/repository.py",
+        "backend/app/modules/workspace/models.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "InMemoryRepository",
+      "target": "WorkspaceMember",
+      "source_files": [
+        "backend/app/core/repository.py",
+        "backend/app/modules/workspace/models.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "InMemoryRepository",
+      "target": "WorkspaceRole",
+      "source_files": [
+        "backend/app/core/repository.py",
+        "backend/app/modules/workspace/models.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "WorkspaceService",
+      "target": "InMemoryRepository",
+      "source_files": [
+        "backend/app/modules/workspace/service.py",
+        "backend/app/core/repository.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "get_current_user_id()",
+      "target": "get_settings()",
+      "source_files": [
+        "backend/app/core/security.py",
+        "backend/app/core/config.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}
