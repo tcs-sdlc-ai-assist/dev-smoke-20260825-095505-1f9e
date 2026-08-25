@@ -1,0 +1,12 @@
+publication:
+  repository_push:
+    status: pending
+    note: Local commits complete; GitHub push follows final verification.
+  deliverables:
+    master_plan: PLAN.md
+    readme: README.md
+    test_report: test_report.yaml
+    developer_metadata: developer_metadata.json
+  runtime:
+    mode: inferred-local-deterministic
+    reason: External MongoDB, Redis, object-store, and LLM credentials were not supplied.

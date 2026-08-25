@@ -1,0 +1,46 @@
+test_layers:
+  unit_and_component:
+    status: passed
+    commands:
+      - command: PYTHONPATH=. "$HOME/venvs/docmind/bin/python" -m pytest tests/test_workspace.py -q
+        result: 3 passed
+      - command: PYTHONPATH=. "$HOME/venvs/docmind/bin/python" -m pytest tests/test_document.py -q
+        result: 2 passed
+      - command: PYTHONPATH=. "$HOME/venvs/docmind/bin/python" -m pytest tests/test_query.py -q
+        result: 3 passed
+      - command: node node_modules/vitest/vitest.mjs run tests/workspace-manager.test.tsx
+        result: 2 passed
+      - command: node node_modules/vitest/vitest.mjs run tests/document-status-row.test.tsx
+        result: 2 passed
+      - command: node node_modules/vitest/vitest.mjs run tests/sse.test.ts
+        result: 1 passed
+  api:
+    status: passed
+    commands:
+      - command: PYTHONPATH=. "$HOME/venvs/docmind/bin/python" -m pytest tests/test_workspace.py -q
+        result: 3 passed
+      - command: PYTHONPATH=. "$HOME/venvs/docmind/bin/python" -m pytest tests/test_document.py -q
+        result: 2 passed
+      - command: PYTHONPATH=. "$HOME/venvs/docmind/bin/python" -m pytest tests/test_query.py -q
+        result: 3 passed
+  integration:
+    status: passed
+    command: PYTHONPATH=. "$HOME/venvs/docmind/bin/python" -m pytest tests/test_usage_integration.py -q
+    result: 1 passed; workspace → document → query → usage plus unauthorized check
+  build:
+    status: passed
+    command: NODE_ENV=production FASTAPI_INTERNAL_URL=http://backend:8000 node node_modules/next/dist/bin/next build
+    result: Next.js production build completed without type errors
+  e2e:
+    status: passed
+    command: NODE_PATH="$PWD/node_modules" node node_modules/@playwright/test/cli.js test
+    result: 4 passed against live FastAPI and Next.js BFF
+    screenshots:
+      - e2e/screenshots/workspace-desktop.png
+      - e2e/screenshots/chat-mobile.png
+  visual_preflight:
+    status: passed
+    review: Desktop workspace and mobile chat screenshots show a restrained, content-first hierarchy, warm-neutral surfaces, readable spacing, responsive single-column mobile layout, and no material design issues.
+notes:
+  - Pytest emitted Python 3.14/pytest-asyncio deprecation warnings but no test failures.
+  - E2E console and page-error listeners observed no browser errors.

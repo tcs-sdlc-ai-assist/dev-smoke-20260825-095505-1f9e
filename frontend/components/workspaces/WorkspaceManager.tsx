@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useEffect, useState } from "react";
+import Link from "next/link";
 
 import { Button } from "@/components/common/Button";
 import { createWorkspace, listWorkspaces } from "@/lib/clientApi";
@@ -63,7 +64,7 @@ export function WorkspaceManager(): JSX.Element {
         {isLoading ? <p className="muted">Loading workspaces…</p> : null}
         {!isLoading && workspaces.length === 0 ? <p className="emptyState">No workspace yet. Create your first one to begin.</p> : null}
         <ul>
-          {workspaces.map((workspace) => <li key={workspace.id}><article className="workspaceItem"><h3>{workspace.name}</h3><p>Owner · {workspace.owner_id}</p></article></li>)}
+          {workspaces.map((workspace) => <li key={workspace.id}><Link className="workspaceItem" href={`/workspaces/${workspace.id}/documents`}><h3>{workspace.name}</h3><p>Owner · {workspace.owner_id}</p></Link></li>)}
         </ul>
       </section>
     </div>

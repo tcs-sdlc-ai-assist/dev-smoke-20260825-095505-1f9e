@@ -1,0 +1,87 @@
+todos:
+  - id: workspace-foundation
+    content: Create workspace/member APIs, BFF proxy, and workspace selection UI.
+    files:
+      - backend/app/main.py
+      - backend/app/core/config.py
+      - backend/app/core/security.py
+      - backend/app/core/deps.py
+      - backend/app/core/repository.py
+      - backend/app/modules/workspace/models.py
+      - backend/app/modules/workspace/service.py
+      - backend/app/modules/workspace/router.py
+      - backend/tests/test_workspace.py
+      - frontend/app/workspaces/page.tsx
+      - frontend/app/api/workspaces/route.ts
+      - frontend/lib/apiClient.ts
+      - frontend/lib/clientApi.ts
+      - frontend/components/workspaces/WorkspaceManager.tsx
+      - frontend/types/workspace.ts
+      - frontend/tests/workspace-manager.test.tsx
+      - e2e/workspace.spec.ts
+    verify: PYTHONPATH=. "$HOME/venvs/docmind/bin/python" -m pytest tests/test_workspace.py -q
+    status: done
+  - id: document-ingestion
+    content: Upload, process, list, delete, and reindex workspace documents with status UI.
+    files:
+      - backend/app/modules/document/models.py
+      - backend/app/modules/document/storage.py
+      - backend/app/modules/document/service.py
+      - backend/app/modules/document/router.py
+      - backend/app/modules/ingestion/extractors.py
+      - backend/app/modules/ingestion/chunker.py
+      - backend/app/modules/ingestion/embedder.py
+      - backend/app/modules/ingestion/tasks.py
+      - backend/app/providers/embedding_provider.py
+      - backend/tests/test_document.py
+      - frontend/app/workspaces/[workspaceId]/documents/page.tsx
+      - frontend/app/api/documents/route.ts
+      - frontend/app/api/documents/[id]/route.ts
+      - frontend/components/documents/UploadDropzone.tsx
+      - frontend/components/documents/DocumentStatusRow.tsx
+      - frontend/types/document.ts
+      - frontend/tests/document-status-row.test.tsx
+      - e2e/documents.spec.ts
+    verify: PYTHONPATH=. "$HOME/venvs/docmind/bin/python" -m pytest tests/test_document.py -q
+    status: done
+  - id: grounded-chat
+    content: Provide tenant-scoped retrieval, SSE answers/citations, conversation feedback, and source-viewing chat UI.
+    files:
+      - backend/app/modules/conversation/models.py
+      - backend/app/modules/conversation/service.py
+      - backend/app/modules/conversation/router.py
+      - backend/app/modules/query/retriever.py
+      - backend/app/modules/query/prompt_builder.py
+      - backend/app/modules/query/citation_mapper.py
+      - backend/app/modules/query/orchestrator.py
+      - backend/app/modules/query/router.py
+      - backend/app/modules/feedback/service.py
+      - backend/app/modules/feedback/router.py
+      - backend/app/providers/llm_provider.py
+      - backend/tests/test_query.py
+      - frontend/app/workspaces/[workspaceId]/chat/page.tsx
+      - frontend/app/api/query/route.ts
+      - frontend/app/api/conversations/[id]/route.ts
+      - frontend/app/api/messages/[id]/feedback/route.ts
+      - frontend/components/chat/ChatWorkspace.tsx
+      - frontend/components/chat/MessageBubble.tsx
+      - frontend/components/chat/CitationChip.tsx
+      - frontend/components/chat/StreamingIndicator.tsx
+      - frontend/components/source-viewer/SourceViewerPanel.tsx
+      - frontend/lib/sse.ts
+      - frontend/types/conversation.ts
+      - frontend/tests/sse.test.ts
+      - e2e/chat.spec.ts
+    verify: PYTHONPATH=. "$HOME/venvs/docmind/bin/python" -m pytest tests/test_query.py -q
+    status: done
+  - id: usage-insights
+    content: Aggregate workspace usage and present it in the BFF-backed usage dashboard.
+    files:
+      - backend/app/modules/usage/service.py
+      - backend/app/modules/usage/router.py
+      - backend/tests/test_usage_integration.py
+      - frontend/app/workspaces/[workspaceId]/usage/page.tsx
+      - frontend/components/usage/UsageSummary.tsx
+      - e2e/usage.spec.ts
+    verify: PYTHONPATH=. "$HOME/venvs/docmind/bin/python" -m pytest tests/test_usage_integration.py -q
+    status: done
