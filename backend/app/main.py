@@ -1,0 +1,39 @@
+"""Configure the DocMind FastAPI application."""
+
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+
+from app.core.config import get_settings
+from app.modules.workspace.router import router as workspace_router
+
+
+def create_app() -> FastAPI:
+    """Create the configured FastAPI application.
+
+    Returns:
+        A FastAPI application with health and workspace routes installed.
+    """
+    settings = get_settings()
+    app = FastAPI(title=settings.app_name)
+    app.add_middleware(
+        CORSMiddleware,
+        allow_origins=[origin.strip() for origin in settings.cors_origins.split(",") if origin.strip()],
+        allow_credentials=True,
+        allow_methods=["*"],
+        allow_headers=["*"],
+    )
+
+    @app.get("/api/health")
+    async def health() -> dict[str, str]:
+        """Report API readiness.
+
+        Returns:
+            A simple healthy status payload.
+        """
+        return {"status": "ok"}
+
+    app.include_router(workspace_router)
+    return app
+
+
+app = create_app()
