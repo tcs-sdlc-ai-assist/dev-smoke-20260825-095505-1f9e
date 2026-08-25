@@ -1,0 +1,14 @@
+{
+  "tech_stack": "Next.js 14 App Router + TypeScript frontend; FastAPI + Pydantic v2 backend; deterministic local in-memory RAG providers with MongoDB/Atlas-compatible production interfaces",
+  "codebase_path": ".",
+  "git_link": "",
+  "readme_path": "README.md",
+  "test_report_path": "test_report.yaml",
+  "tests_ran": true,
+  "unit_tests_passed": true,
+  "integration_tests_ran": true,
+  "api_tests_ran": true,
+  "e2e_tests_ran": true,
+  "commits_count": 6,
+  "run_mode": "greenfield"
+}

@@ -3882,6 +3882,56 @@
       "community": 2
     },
     {
+      "id": "e2e_chat_spec",
+      "label": "chat.spec.ts",
+      "file_type": "code",
+      "source_file": "e2e/chat.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "e2e_chat_spec_createworkspace",
+      "label": "createWorkspace()",
+      "file_type": "code",
+      "source_file": "e2e/chat.spec.ts",
+      "source_location": "L3",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "e2e_documents_spec",
+      "label": "documents.spec.ts",
+      "file_type": "code",
+      "source_file": "e2e/documents.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "e2e_documents_spec_createworkspace",
+      "label": "createWorkspace()",
+      "file_type": "code",
+      "source_file": "e2e/documents.spec.ts",
+      "source_location": "L3",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "e2e_usage_spec",
+      "label": "usage.spec.ts",
+      "file_type": "code",
+      "source_file": "e2e/usage.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "e2e_workspace_spec",
+      "label": "workspace.spec.ts",
+      "file_type": "code",
+      "source_file": "e2e/workspace.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
       "id": "frontend_app_api_conversations_id_route",
       "label": "route.ts",
       "file_type": "code",
@@ -4460,7 +4510,7 @@
       "label": "WorkspaceManager()",
       "file_type": "code",
       "source_file": "frontend/components/workspaces/WorkspaceManager.tsx",
-      "source_location": "L9",
+      "source_location": "L10",
       "_callable": true,
       "_origin": "ast",
       "community": 5
@@ -4899,6 +4949,14 @@
       "source_location": "L1",
       "_origin": "ast",
       "community": 4
+    },
+    {
+      "id": "frontend_playwright_config",
+      "label": "playwright.config.ts",
+      "file_type": "code",
+      "source_file": "frontend/playwright.config.ts",
+      "source_location": "L1",
+      "_origin": "ast"
     },
     {
       "id": "frontend_tests_document_status_row_test",
@@ -5423,6 +5481,62 @@
       "file_type": "document",
       "source_file": "PLAN.md",
       "source_location": "L127",
+      "_origin": "ast"
+    },
+    {
+      "id": "readme",
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "readme_docmind",
+      "label": "DocMind",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "readme_stack",
+      "label": "Stack",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "_origin": "ast"
+    },
+    {
+      "id": "readme_run_locally",
+      "label": "Run locally",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L12",
+      "_origin": "ast"
+    },
+    {
+      "id": "readme_docker_compose",
+      "label": "Docker Compose",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L33",
+      "_origin": "ast"
+    },
+    {
+      "id": "readme_verification",
+      "label": "Verification",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L41",
+      "_origin": "ast"
+    },
+    {
+      "id": "readme_license",
+      "label": "License",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L52",
       "_origin": "ast"
     }
   ],
@@ -13025,6 +13139,26 @@
       "_origin": "ast"
     },
     {
+      "source": "e2e_chat_spec",
+      "target": "e2e_chat_spec_createworkspace",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "e2e/chat.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "e2e_documents_spec",
+      "target": "e2e_documents_spec_createworkspace",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "e2e/documents.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
       "source": "frontend_app_api_conversations_id_route",
       "target": "frontend_app_api_conversations_id_route_context",
       "relation": "contains",
@@ -14058,7 +14192,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "frontend/components/workspaces/WorkspaceManager.tsx",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast"
     },
@@ -14069,7 +14203,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "frontend/components/workspaces/WorkspaceManager.tsx",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast"
     },
@@ -14080,7 +14214,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "frontend/components/workspaces/WorkspaceManager.tsx",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast"
     },
@@ -14091,7 +14225,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "frontend/components/workspaces/WorkspaceManager.tsx",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast"
     },
@@ -14102,7 +14236,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "frontend/components/workspaces/WorkspaceManager.tsx",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast"
     },
@@ -14113,7 +14247,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "frontend/components/workspaces/WorkspaceManager.tsx",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0,
       "_origin": "ast"
     },
@@ -14124,7 +14258,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "frontend/components/workspaces/WorkspaceManager.tsx",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0,
       "_origin": "ast"
     },
@@ -14134,7 +14268,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/components/workspaces/WorkspaceManager.tsx",
-      "source_location": "L9",
+      "source_location": "L10",
       "weight": 1.0,
       "_origin": "ast"
     },
@@ -15208,6 +15342,66 @@
       "confidence": "EXTRACTED",
       "source_file": "PLAN.md",
       "source_location": "L127",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "readme",
+      "target": "readme_docmind",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "readme_docmind",
+      "target": "readme_stack",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "readme_docmind",
+      "target": "readme_run_locally",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "readme_docmind",
+      "target": "readme_docker_compose",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "readme_docmind",
+      "target": "readme_verification",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "readme_docmind",
+      "target": "readme_license",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L52",
       "weight": 1.0,
       "_origin": "ast"
     },
@@ -17202,7 +17396,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "frontend/components/workspaces/WorkspaceManager.tsx",
-      "source_location": "L19",
+      "source_location": "L20",
       "weight": 1.0,
       "_origin": "ast"
     },
@@ -17246,6 +17440,58 @@
       "confidence_score": 1.0,
       "_src": "backend_app_core_deps_get_repository",
       "_tgt": "backend_app_core_deps_require_workspace_owner"
+    },
+    {
+      "source": "backend_app_core_deps_get_repository",
+      "target": "backend_app_modules_conversation_router_delete_conversation",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/conversation/router.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_deps_get_repository",
+      "_tgt": "backend_app_modules_conversation_router_delete_conversation"
+    },
+    {
+      "source": "backend_app_core_deps_get_repository",
+      "target": "backend_app_modules_conversation_router_get_conversation",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/conversation/router.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_deps_get_repository",
+      "_tgt": "backend_app_modules_conversation_router_get_conversation"
+    },
+    {
+      "source": "backend_app_core_deps_get_repository",
+      "target": "backend_app_modules_conversation_router_get_conversation_service",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/conversation/router.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_deps_get_repository",
+      "_tgt": "backend_app_modules_conversation_router_get_conversation_service"
+    },
+    {
+      "source": "backend_app_core_deps_get_repository",
+      "target": "backend_app_modules_conversation_router_list_conversations",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/conversation/router.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_deps_get_repository",
+      "_tgt": "backend_app_modules_conversation_router_list_conversations"
     },
     {
       "source": "backend_app_core_deps_get_repository",
@@ -17314,6 +17560,58 @@
     },
     {
       "source": "backend_app_core_deps_get_repository",
+      "target": "backend_app_modules_feedback_router_get_feedback_service",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/feedback/router.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_deps_get_repository",
+      "_tgt": "backend_app_modules_feedback_router_get_feedback_service"
+    },
+    {
+      "source": "backend_app_core_deps_get_repository",
+      "target": "backend_app_modules_feedback_router_submit_feedback",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/feedback/router.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_deps_get_repository",
+      "_tgt": "backend_app_modules_feedback_router_submit_feedback"
+    },
+    {
+      "source": "backend_app_core_deps_get_repository",
+      "target": "backend_app_modules_query_router_get_orchestrator",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/query/router.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_deps_get_repository",
+      "_tgt": "backend_app_modules_query_router_get_orchestrator"
+    },
+    {
+      "source": "backend_app_core_deps_get_repository",
+      "target": "backend_app_modules_query_router_query_workspace",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/query/router.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_deps_get_repository",
+      "_tgt": "backend_app_modules_query_router_query_workspace"
+    },
+    {
+      "source": "backend_app_core_deps_get_repository",
       "target": "backend_app_modules_workspace_router_get_workspace_service",
       "relation": "references",
       "context": "generic_arg",
@@ -17328,106 +17626,15 @@
     },
     {
       "source": "backend_app_core_deps_get_repository",
-      "target": "backend_app_modules_conversation_router_delete_conversation",
+      "target": "backend_app_modules_usage_router_get_usage_service",
       "relation": "references",
       "context": "generic_arg",
       "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/conversation/router.py",
-      "source_location": "L81",
+      "source_file": "backend/app/modules/usage/router.py",
+      "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_conversation_router_delete_conversation",
-      "_tgt": "backend_app_core_deps_get_repository"
-    },
-    {
-      "source": "backend_app_core_deps_get_repository",
-      "target": "backend_app_modules_conversation_router_get_conversation",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/conversation/router.py",
-      "source_location": "L51",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_conversation_router_get_conversation",
-      "_tgt": "backend_app_core_deps_get_repository"
-    },
-    {
-      "source": "backend_app_core_deps_get_repository",
-      "target": "backend_app_modules_conversation_router_get_conversation_service",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/conversation/router.py",
-      "source_location": "L16",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_conversation_router_get_conversation_service",
-      "_tgt": "backend_app_core_deps_get_repository"
-    },
-    {
-      "source": "backend_app_core_deps_get_repository",
-      "target": "backend_app_modules_conversation_router_list_conversations",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/conversation/router.py",
-      "source_location": "L29",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_conversation_router_list_conversations",
-      "_tgt": "backend_app_core_deps_get_repository"
-    },
-    {
-      "source": "backend_app_core_deps_get_repository",
-      "target": "backend_app_modules_feedback_router_get_feedback_service",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/feedback/router.py",
-      "source_location": "L16",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_feedback_router_get_feedback_service",
-      "_tgt": "backend_app_core_deps_get_repository"
-    },
-    {
-      "source": "backend_app_core_deps_get_repository",
-      "target": "backend_app_modules_feedback_router_submit_feedback",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/feedback/router.py",
-      "source_location": "L29",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_feedback_router_submit_feedback",
-      "_tgt": "backend_app_core_deps_get_repository"
-    },
-    {
-      "source": "backend_app_core_deps_get_repository",
-      "target": "backend_app_modules_query_router_get_orchestrator",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/query/router.py",
-      "source_location": "L21",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_query_router_get_orchestrator",
-      "_tgt": "backend_app_core_deps_get_repository"
-    },
-    {
-      "source": "backend_app_core_deps_get_repository",
-      "target": "backend_app_modules_query_router_query_workspace",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/query/router.py",
-      "source_location": "L34",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_query_router_query_workspace",
+      "_src": "backend_app_modules_usage_router_get_usage_service",
       "_tgt": "backend_app_core_deps_get_repository"
     },
     {
@@ -17457,6 +17664,19 @@
       "confidence_score": 1.0,
       "_src": "backend_app_core_deps_require_workspace_member",
       "_tgt": "backend_app_modules_workspace_router_list_members"
+    },
+    {
+      "source": "backend_app_core_deps_require_workspace_member",
+      "target": "backend_app_modules_usage_router_get_usage",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/usage/router.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_modules_usage_router_get_usage",
+      "_tgt": "backend_app_core_deps_require_workspace_member"
     },
     {
       "source": "backend_app_core_deps_py_depends",
@@ -17527,6 +17747,71 @@
       "confidence_score": 1.0,
       "_src": "backend_app_core_deps_require_workspace_owner",
       "_tgt": "backend_app_modules_workspace_router_update_member"
+    },
+    {
+      "source": "backend_app_core_repository_inmemoryrepository",
+      "target": "backend_app_modules_conversation_router_delete_conversation",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/conversation/router.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_repository_inmemoryrepository",
+      "_tgt": "backend_app_modules_conversation_router_delete_conversation"
+    },
+    {
+      "source": "backend_app_core_repository_inmemoryrepository",
+      "target": "backend_app_modules_conversation_router_get_conversation",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/conversation/router.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_repository_inmemoryrepository",
+      "_tgt": "backend_app_modules_conversation_router_get_conversation"
+    },
+    {
+      "source": "backend_app_core_repository_inmemoryrepository",
+      "target": "backend_app_modules_conversation_router_get_conversation_service",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/conversation/router.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_repository_inmemoryrepository",
+      "_tgt": "backend_app_modules_conversation_router_get_conversation_service"
+    },
+    {
+      "source": "backend_app_core_repository_inmemoryrepository",
+      "target": "backend_app_modules_conversation_router_list_conversations",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/conversation/router.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_repository_inmemoryrepository",
+      "_tgt": "backend_app_modules_conversation_router_list_conversations"
+    },
+    {
+      "source": "backend_app_core_repository_inmemoryrepository",
+      "target": "backend_app_modules_conversation_service_conversationservice_init",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/conversation/service.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_repository_inmemoryrepository",
+      "_tgt": "backend_app_modules_conversation_service_conversationservice_init"
     },
     {
       "source": "backend_app_core_repository_inmemoryrepository",
@@ -17621,6 +17906,45 @@
     },
     {
       "source": "backend_app_core_repository_inmemoryrepository",
+      "target": "backend_app_modules_feedback_router_get_feedback_service",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/feedback/router.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_repository_inmemoryrepository",
+      "_tgt": "backend_app_modules_feedback_router_get_feedback_service"
+    },
+    {
+      "source": "backend_app_core_repository_inmemoryrepository",
+      "target": "backend_app_modules_feedback_router_submit_feedback",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/feedback/router.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_repository_inmemoryrepository",
+      "_tgt": "backend_app_modules_feedback_router_submit_feedback"
+    },
+    {
+      "source": "backend_app_core_repository_inmemoryrepository",
+      "target": "backend_app_modules_feedback_service_feedbackservice_init",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/feedback/service.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_repository_inmemoryrepository",
+      "_tgt": "backend_app_modules_feedback_service_feedbackservice_init"
+    },
+    {
+      "source": "backend_app_core_repository_inmemoryrepository",
       "target": "backend_app_modules_ingestion_tasks_process_document",
       "relation": "references",
       "context": "parameter_type",
@@ -17631,6 +17955,45 @@
       "_origin": "ast",
       "_src": "backend_app_core_repository_inmemoryrepository",
       "_tgt": "backend_app_modules_ingestion_tasks_process_document"
+    },
+    {
+      "source": "backend_app_core_repository_inmemoryrepository",
+      "target": "backend_app_modules_query_retriever_workspaceretriever_init",
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/query/retriever.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_repository_inmemoryrepository",
+      "_tgt": "backend_app_modules_query_retriever_workspaceretriever_init"
+    },
+    {
+      "source": "backend_app_core_repository_inmemoryrepository",
+      "target": "backend_app_modules_query_router_get_orchestrator",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/query/router.py",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_repository_inmemoryrepository",
+      "_tgt": "backend_app_modules_query_router_get_orchestrator"
+    },
+    {
+      "source": "backend_app_core_repository_inmemoryrepository",
+      "target": "backend_app_modules_query_router_query_workspace",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/query/router.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_repository_inmemoryrepository",
+      "_tgt": "backend_app_modules_query_router_query_workspace"
     },
     {
       "source": "backend_app_core_repository_inmemoryrepository",
@@ -17662,145 +18025,28 @@
     },
     {
       "source": "backend_app_core_repository_inmemoryrepository",
-      "target": "backend_app_modules_conversation_router_delete_conversation",
+      "target": "backend_app_modules_usage_router_get_usage_service",
       "relation": "references",
       "context": "generic_arg",
       "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/conversation/router.py",
-      "source_location": "L81",
+      "source_file": "backend/app/modules/usage/router.py",
+      "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_conversation_router_delete_conversation",
+      "_src": "backend_app_modules_usage_router_get_usage_service",
       "_tgt": "backend_app_core_repository_inmemoryrepository"
     },
     {
       "source": "backend_app_core_repository_inmemoryrepository",
-      "target": "backend_app_modules_conversation_router_get_conversation",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/conversation/router.py",
-      "source_location": "L51",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_conversation_router_get_conversation",
-      "_tgt": "backend_app_core_repository_inmemoryrepository"
-    },
-    {
-      "source": "backend_app_core_repository_inmemoryrepository",
-      "target": "backend_app_modules_conversation_router_get_conversation_service",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/conversation/router.py",
-      "source_location": "L16",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_conversation_router_get_conversation_service",
-      "_tgt": "backend_app_core_repository_inmemoryrepository"
-    },
-    {
-      "source": "backend_app_core_repository_inmemoryrepository",
-      "target": "backend_app_modules_conversation_router_list_conversations",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/conversation/router.py",
-      "source_location": "L29",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_conversation_router_list_conversations",
-      "_tgt": "backend_app_core_repository_inmemoryrepository"
-    },
-    {
-      "source": "backend_app_core_repository_inmemoryrepository",
-      "target": "backend_app_modules_conversation_service_conversationservice_init",
+      "target": "backend_app_modules_usage_service_usageservice_init",
       "relation": "references",
       "context": "parameter_type",
       "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/conversation/service.py",
-      "source_location": "L10",
+      "source_file": "backend/app/modules/usage/service.py",
+      "source_location": "L9",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_conversation_service_conversationservice_init",
-      "_tgt": "backend_app_core_repository_inmemoryrepository"
-    },
-    {
-      "source": "backend_app_core_repository_inmemoryrepository",
-      "target": "backend_app_modules_feedback_router_get_feedback_service",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/feedback/router.py",
-      "source_location": "L16",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_feedback_router_get_feedback_service",
-      "_tgt": "backend_app_core_repository_inmemoryrepository"
-    },
-    {
-      "source": "backend_app_core_repository_inmemoryrepository",
-      "target": "backend_app_modules_feedback_router_submit_feedback",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/feedback/router.py",
-      "source_location": "L29",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_feedback_router_submit_feedback",
-      "_tgt": "backend_app_core_repository_inmemoryrepository"
-    },
-    {
-      "source": "backend_app_core_repository_inmemoryrepository",
-      "target": "backend_app_modules_feedback_service_feedbackservice_init",
-      "relation": "references",
-      "context": "parameter_type",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/feedback/service.py",
-      "source_location": "L10",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_feedback_service_feedbackservice_init",
-      "_tgt": "backend_app_core_repository_inmemoryrepository"
-    },
-    {
-      "source": "backend_app_core_repository_inmemoryrepository",
-      "target": "backend_app_modules_query_retriever_workspaceretriever_init",
-      "relation": "references",
-      "context": "parameter_type",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/query/retriever.py",
-      "source_location": "L14",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_query_retriever_workspaceretriever_init",
-      "_tgt": "backend_app_core_repository_inmemoryrepository"
-    },
-    {
-      "source": "backend_app_core_repository_inmemoryrepository",
-      "target": "backend_app_modules_query_router_get_orchestrator",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/query/router.py",
-      "source_location": "L21",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_query_router_get_orchestrator",
-      "_tgt": "backend_app_core_repository_inmemoryrepository"
-    },
-    {
-      "source": "backend_app_core_repository_inmemoryrepository",
-      "target": "backend_app_modules_query_router_query_workspace",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/query/router.py",
-      "source_location": "L34",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_query_router_query_workspace",
+      "_src": "backend_app_modules_usage_service_usageservice_init",
       "_tgt": "backend_app_core_repository_inmemoryrepository"
     },
     {
@@ -17948,6 +18194,45 @@
     },
     {
       "source": "backend_app_core_security_get_current_user_id",
+      "target": "backend_app_modules_conversation_router_delete_conversation",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/conversation/router.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_security_get_current_user_id",
+      "_tgt": "backend_app_modules_conversation_router_delete_conversation"
+    },
+    {
+      "source": "backend_app_core_security_get_current_user_id",
+      "target": "backend_app_modules_conversation_router_get_conversation",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/conversation/router.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_security_get_current_user_id",
+      "_tgt": "backend_app_modules_conversation_router_get_conversation"
+    },
+    {
+      "source": "backend_app_core_security_get_current_user_id",
+      "target": "backend_app_modules_conversation_router_list_conversations",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/conversation/router.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_security_get_current_user_id",
+      "_tgt": "backend_app_modules_conversation_router_list_conversations"
+    },
+    {
+      "source": "backend_app_core_security_get_current_user_id",
       "target": "backend_app_modules_document_router_delete_document",
       "relation": "references",
       "context": "generic_arg",
@@ -18000,6 +18285,32 @@
     },
     {
       "source": "backend_app_core_security_get_current_user_id",
+      "target": "backend_app_modules_feedback_router_submit_feedback",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/feedback/router.py",
+      "source_location": "L29",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_security_get_current_user_id",
+      "_tgt": "backend_app_modules_feedback_router_submit_feedback"
+    },
+    {
+      "source": "backend_app_core_security_get_current_user_id",
+      "target": "backend_app_modules_query_router_query_workspace",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/query/router.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_core_security_get_current_user_id",
+      "_tgt": "backend_app_modules_query_router_query_workspace"
+    },
+    {
+      "source": "backend_app_core_security_get_current_user_id",
       "target": "backend_app_modules_workspace_router_create_workspace",
       "relation": "references",
       "context": "generic_arg",
@@ -18027,71 +18338,6 @@
       "_tgt": "backend_app_modules_workspace_router_list_workspaces"
     },
     {
-      "source": "backend_app_core_security_get_current_user_id",
-      "target": "backend_app_modules_conversation_router_delete_conversation",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/conversation/router.py",
-      "source_location": "L81",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_conversation_router_delete_conversation",
-      "_tgt": "backend_app_core_security_get_current_user_id"
-    },
-    {
-      "source": "backend_app_core_security_get_current_user_id",
-      "target": "backend_app_modules_conversation_router_get_conversation",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/conversation/router.py",
-      "source_location": "L51",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_conversation_router_get_conversation",
-      "_tgt": "backend_app_core_security_get_current_user_id"
-    },
-    {
-      "source": "backend_app_core_security_get_current_user_id",
-      "target": "backend_app_modules_conversation_router_list_conversations",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/conversation/router.py",
-      "source_location": "L29",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_conversation_router_list_conversations",
-      "_tgt": "backend_app_core_security_get_current_user_id"
-    },
-    {
-      "source": "backend_app_core_security_get_current_user_id",
-      "target": "backend_app_modules_feedback_router_submit_feedback",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/feedback/router.py",
-      "source_location": "L29",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_feedback_router_submit_feedback",
-      "_tgt": "backend_app_core_security_get_current_user_id"
-    },
-    {
-      "source": "backend_app_core_security_get_current_user_id",
-      "target": "backend_app_modules_query_router_query_workspace",
-      "relation": "references",
-      "context": "generic_arg",
-      "confidence": "EXTRACTED",
-      "source_file": "backend/app/modules/query/router.py",
-      "source_location": "L34",
-      "weight": 1.0,
-      "_origin": "ast",
-      "_src": "backend_app_modules_query_router_query_workspace",
-      "_tgt": "backend_app_core_security_get_current_user_id"
-    },
-    {
       "source": "backend_app_modules_conversation_models_conversationmessage",
       "target": "backend_app_modules_conversation_service_conversationservice_add_message",
       "relation": "references",
@@ -18101,8 +18347,8 @@
       "source_location": "L78",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_conversation_service_conversationservice_add_message",
-      "_tgt": "backend_app_modules_conversation_models_conversationmessage"
+      "_src": "backend_app_modules_conversation_models_conversationmessage",
+      "_tgt": "backend_app_modules_conversation_service_conversationservice_add_message"
     },
     {
       "source": "backend_app_modules_conversation_models_queryrequest",
@@ -18114,8 +18360,8 @@
       "source_location": "L44",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_query_orchestrator_queryorchestrator_stream",
-      "_tgt": "backend_app_modules_conversation_models_queryrequest"
+      "_src": "backend_app_modules_conversation_models_queryrequest",
+      "_tgt": "backend_app_modules_query_orchestrator_queryorchestrator_stream"
     },
     {
       "source": "backend_app_modules_conversation_models_queryrequest",
@@ -18127,8 +18373,8 @@
       "source_location": "L34",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_query_router_query_workspace",
-      "_tgt": "backend_app_modules_conversation_models_queryrequest"
+      "_src": "backend_app_modules_conversation_models_queryrequest",
+      "_tgt": "backend_app_modules_query_router_query_workspace"
     },
     {
       "source": "backend_app_modules_conversation_models_feedbackrequest",
@@ -18140,8 +18386,8 @@
       "source_location": "L29",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_feedback_router_submit_feedback",
-      "_tgt": "backend_app_modules_conversation_models_feedbackrequest"
+      "_src": "backend_app_modules_conversation_models_feedbackrequest",
+      "_tgt": "backend_app_modules_feedback_router_submit_feedback"
     },
     {
       "source": "backend_app_modules_conversation_models_feedbackrequest",
@@ -18153,8 +18399,8 @@
       "source_location": "L18",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_feedback_service_feedbackservice_create",
-      "_tgt": "backend_app_modules_conversation_models_feedbackrequest"
+      "_src": "backend_app_modules_conversation_models_feedbackrequest",
+      "_tgt": "backend_app_modules_feedback_service_feedbackservice_create"
     },
     {
       "source": "backend_app_modules_conversation_models_messagefeedback",
@@ -18166,8 +18412,8 @@
       "source_location": "L29",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_feedback_router_submit_feedback",
-      "_tgt": "backend_app_modules_conversation_models_messagefeedback"
+      "_src": "backend_app_modules_conversation_models_messagefeedback",
+      "_tgt": "backend_app_modules_feedback_router_submit_feedback"
     },
     {
       "source": "backend_app_modules_conversation_models_messagefeedback",
@@ -18179,8 +18425,8 @@
       "source_location": "L18",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_feedback_service_feedbackservice_create",
-      "_tgt": "backend_app_modules_conversation_models_messagefeedback"
+      "_src": "backend_app_modules_conversation_models_messagefeedback",
+      "_tgt": "backend_app_modules_feedback_service_feedbackservice_create"
     },
     {
       "source": "backend_app_modules_conversation_router_get_conversation_service",
@@ -18218,8 +18464,8 @@
       "source_location": "L29",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_conversation_router_list_conversations",
-      "_tgt": "backend_app_modules_conversation_router_get_conversation_service"
+      "_src": "backend_app_modules_conversation_router_get_conversation_service",
+      "_tgt": "backend_app_modules_conversation_router_list_conversations"
     },
     {
       "source": "backend_app_modules_conversation_router_py_depends",
@@ -18374,8 +18620,8 @@
       "source_location": "L32",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_query_orchestrator_queryorchestrator_init",
-      "_tgt": "backend_app_modules_conversation_service_conversationservice"
+      "_src": "backend_app_modules_conversation_service_conversationservice",
+      "_tgt": "backend_app_modules_query_orchestrator_queryorchestrator_init"
     },
     {
       "source": "backend_app_modules_conversation_service_py_conversation",
@@ -18413,8 +18659,8 @@
       "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_query_citation_mapper_map_citations",
-      "_tgt": "backend_app_modules_document_models_documentchunk"
+      "_src": "backend_app_modules_document_models_documentchunk",
+      "_tgt": "backend_app_modules_query_citation_mapper_map_citations"
     },
     {
       "source": "backend_app_modules_document_models_documentchunk",
@@ -18426,8 +18672,8 @@
       "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_query_prompt_builder_build_grounded_prompt",
-      "_tgt": "backend_app_modules_document_models_documentchunk"
+      "_src": "backend_app_modules_document_models_documentchunk",
+      "_tgt": "backend_app_modules_query_prompt_builder_build_grounded_prompt"
     },
     {
       "source": "backend_app_modules_document_models_documentchunk",
@@ -18439,8 +18685,8 @@
       "source_location": "L24",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_query_retriever_workspaceretriever_retrieve",
-      "_tgt": "backend_app_modules_document_models_documentchunk"
+      "_src": "backend_app_modules_document_models_documentchunk",
+      "_tgt": "backend_app_modules_query_retriever_workspaceretriever_retrieve"
     },
     {
       "source": "backend_app_modules_document_router_get_document_service",
@@ -18608,8 +18854,8 @@
       "source_location": "L118",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_document_router_reindex_document",
-      "_tgt": "backend_app_modules_document_router_py_query"
+      "_src": "backend_app_modules_document_router_py_query",
+      "_tgt": "backend_app_modules_document_router_reindex_document"
     },
     {
       "source": "backend_app_modules_document_router_py_min_length",
@@ -18647,8 +18893,8 @@
       "source_location": "L118",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_document_router_reindex_document",
-      "_tgt": "backend_app_modules_document_router_py_min_length"
+      "_src": "backend_app_modules_document_router_py_min_length",
+      "_tgt": "backend_app_modules_document_router_reindex_document"
     },
     {
       "source": "backend_app_modules_document_router_py_document",
@@ -18751,8 +18997,8 @@
       "source_location": "L29",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_feedback_router_submit_feedback",
-      "_tgt": "backend_app_modules_feedback_router_get_feedback_service"
+      "_src": "backend_app_modules_feedback_router_get_feedback_service",
+      "_tgt": "backend_app_modules_feedback_router_submit_feedback"
     },
     {
       "source": "backend_app_modules_feedback_router_py_depends",
@@ -18764,8 +19010,8 @@
       "source_location": "L29",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_feedback_router_submit_feedback",
-      "_tgt": "backend_app_modules_feedback_router_py_depends"
+      "_src": "backend_app_modules_feedback_router_py_depends",
+      "_tgt": "backend_app_modules_feedback_router_submit_feedback"
     },
     {
       "source": "backend_app_modules_feedback_router_py_post",
@@ -18777,8 +19023,8 @@
       "weight": 1.0,
       "context": "decorator",
       "_origin": "ast",
-      "_src": "backend_app_modules_feedback_router_submit_feedback",
-      "_tgt": "backend_app_modules_feedback_router_py_post"
+      "_src": "backend_app_modules_feedback_router_py_post",
+      "_tgt": "backend_app_modules_feedback_router_submit_feedback"
     },
     {
       "source": "backend_app_modules_ingestion_embedder_chunkembedder",
@@ -18816,8 +19062,8 @@
       "source_location": "L34",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_query_router_query_workspace",
-      "_tgt": "backend_app_modules_query_orchestrator_queryorchestrator"
+      "_src": "backend_app_modules_query_orchestrator_queryorchestrator",
+      "_tgt": "backend_app_modules_query_router_query_workspace"
     },
     {
       "source": "backend_app_modules_query_router_get_orchestrator",
@@ -18829,8 +19075,8 @@
       "source_location": "L34",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_query_router_query_workspace",
-      "_tgt": "backend_app_modules_query_router_get_orchestrator"
+      "_src": "backend_app_modules_query_router_get_orchestrator",
+      "_tgt": "backend_app_modules_query_router_query_workspace"
     },
     {
       "source": "backend_app_modules_query_router_py_depends",
@@ -18842,8 +19088,8 @@
       "source_location": "L34",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_app_modules_query_router_query_workspace",
-      "_tgt": "backend_app_modules_query_router_py_depends"
+      "_src": "backend_app_modules_query_router_py_depends",
+      "_tgt": "backend_app_modules_query_router_query_workspace"
     },
     {
       "source": "backend_app_modules_query_router_py_post",
@@ -18855,8 +19101,47 @@
       "weight": 1.0,
       "context": "decorator",
       "_origin": "ast",
-      "_src": "backend_app_modules_query_router_query_workspace",
-      "_tgt": "backend_app_modules_query_router_py_post"
+      "_src": "backend_app_modules_query_router_py_post",
+      "_tgt": "backend_app_modules_query_router_query_workspace"
+    },
+    {
+      "source": "backend_app_modules_usage_router_get_usage_service",
+      "target": "backend_app_modules_usage_router_get_usage",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/usage/router.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_modules_usage_router_get_usage",
+      "_tgt": "backend_app_modules_usage_router_get_usage_service"
+    },
+    {
+      "source": "backend_app_modules_usage_router_py_depends",
+      "target": "backend_app_modules_usage_router_get_usage",
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/usage/router.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast",
+      "_src": "backend_app_modules_usage_router_get_usage",
+      "_tgt": "backend_app_modules_usage_router_py_depends"
+    },
+    {
+      "source": "backend_app_modules_usage_router_py_get",
+      "target": "backend_app_modules_usage_router_get_usage",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/app/modules/usage/router.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "context": "decorator",
+      "_origin": "ast",
+      "_src": "backend_app_modules_usage_router_get_usage",
+      "_tgt": "backend_app_modules_usage_router_py_get"
     },
     {
       "source": "backend_app_modules_workspace_models_workspacecreate",
@@ -19363,8 +19648,8 @@
       "weight": 1.0,
       "context": "decorator",
       "_origin": "ast",
-      "_src": "backend_tests_test_query_reset_repository",
-      "_tgt": "backend_tests_test_query_py_fixture"
+      "_src": "backend_tests_test_query_py_fixture",
+      "_tgt": "backend_tests_test_query_reset_repository"
     },
     {
       "source": "backend_tests_test_query_py_asyncclient",
@@ -19376,8 +19661,8 @@
       "source_location": "L42",
       "weight": 1.0,
       "_origin": "ast",
-      "_src": "backend_tests_test_query_upload_text",
-      "_tgt": "backend_tests_test_query_py_asyncclient"
+      "_src": "backend_tests_test_query_py_asyncclient",
+      "_tgt": "backend_tests_test_query_upload_text"
     },
     {
       "source": "backend_tests_test_query_py_asyncio",
@@ -19389,8 +19674,8 @@
       "weight": 1.0,
       "context": "decorator",
       "_origin": "ast",
-      "_src": "backend_tests_test_query_test_query_abstains_when_workspace_has_no_relevant_evidence",
-      "_tgt": "backend_tests_test_query_py_asyncio"
+      "_src": "backend_tests_test_query_py_asyncio",
+      "_tgt": "backend_tests_test_query_test_query_abstains_when_workspace_has_no_relevant_evidence"
     },
     {
       "source": "backend_tests_test_query_py_asyncio",
@@ -19402,8 +19687,8 @@
       "weight": 1.0,
       "context": "decorator",
       "_origin": "ast",
-      "_src": "backend_tests_test_query_test_query_never_retrieves_other_tenant_chunks_or_conversations",
-      "_tgt": "backend_tests_test_query_py_asyncio"
+      "_src": "backend_tests_test_query_py_asyncio",
+      "_tgt": "backend_tests_test_query_test_query_never_retrieves_other_tenant_chunks_or_conversations"
     },
     {
       "source": "backend_tests_test_query_py_asyncio",
@@ -19415,8 +19700,34 @@
       "weight": 1.0,
       "context": "decorator",
       "_origin": "ast",
-      "_src": "backend_tests_test_query_test_query_streams_grounded_answer_citations_and_persists_turns",
-      "_tgt": "backend_tests_test_query_py_asyncio"
+      "_src": "backend_tests_test_query_py_asyncio",
+      "_tgt": "backend_tests_test_query_test_query_streams_grounded_answer_citations_and_persists_turns"
+    },
+    {
+      "source": "backend_tests_test_usage_integration_py_fixture",
+      "target": "backend_tests_test_usage_integration_reset_state",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/tests/test_usage_integration.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "context": "decorator",
+      "_origin": "ast",
+      "_src": "backend_tests_test_usage_integration_reset_state",
+      "_tgt": "backend_tests_test_usage_integration_py_fixture"
+    },
+    {
+      "source": "backend_tests_test_usage_integration_py_asyncio",
+      "target": "backend_tests_test_usage_integration_test_usage_consumes_document_and_query_activity",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/tests/test_usage_integration.py",
+      "source_location": "L17",
+      "weight": 1.0,
+      "context": "decorator",
+      "_origin": "ast",
+      "_src": "backend_tests_test_usage_integration_test_usage_consumes_document_and_query_activity",
+      "_tgt": "backend_tests_test_usage_integration_py_asyncio"
     },
     {
       "source": "backend_tests_test_workspace_py_fixture",
@@ -19472,10 +19783,10 @@
     }
   ],
   "metadata": {
-    "built_at": "2026-08-25T11:16:58.854610+00:00",
+    "built_at": "2026-08-25T11:28:12.762355+00:00",
     "version": "graph_update-v1",
     "codebase_root": "C:\\Users\\Radheya\\Desktop\\sdlc_core\\mkt-nxs-project\\sdlc-api\\scripts\\developer_smoke_out\\developer_smoke\\dev-smoke-20260825-095505-1f9e\\developer",
     "force": true,
-    "files_scanned": 75
+    "files_scanned": 83
   }
 }
