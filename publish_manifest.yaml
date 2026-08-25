@@ -1,7 +1,8 @@
 publication:
   repository_push:
-    status: ready
-    note: Local commits, all planned files, full regression, and live E2E verification completed; GitHub push is next.
+    status: pushed
+    url: https://github.com/tcs-sdlc-ai-assist/dev-smoke-20260825-095505-1f9e
+    note: Local commits, all planned files, full regression, and live E2E verification completed; master was pushed successfully.
   verification:
     planned_files: passed
     backend_tests: 9 passed

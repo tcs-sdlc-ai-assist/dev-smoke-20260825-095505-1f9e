@@ -1,7 +1,7 @@
 {
   "tech_stack": "Next.js 14 App Router + TypeScript frontend; FastAPI + Pydantic v2 backend; deterministic local in-memory RAG providers with MongoDB/Atlas-compatible production interfaces",
   "codebase_path": ".",
-  "git_link": "",
+  "git_link": "https://github.com/tcs-sdlc-ai-assist/dev-smoke-20260825-095505-1f9e",
   "readme_path": "README.md",
   "test_report_path": "test_report.yaml",
   "tests_ran": true,
