@@ -1,0 +1,1 @@
+export function StreamingIndicator(): JSX.Element { return <p className="muted" role="status" aria-live="polite">Grounding answer in workspace sources…</p>; }

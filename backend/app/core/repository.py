@@ -4,6 +4,7 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from uuid import uuid4
 
+from app.modules.conversation.models import Citation, Conversation, ConversationMessage, MessageFeedback, MessageRole
 from app.modules.document.models import Document, DocumentChunk, DocumentStatus
 from app.modules.workspace.models import Workspace, WorkspaceMember, WorkspaceRole
 
@@ -17,6 +18,9 @@ class InMemoryRepository:
         self._memberships: dict[str, dict[str, WorkspaceRole]] = defaultdict(dict)
         self._documents: dict[str, Document] = {}
         self._chunks: dict[str, list[DocumentChunk]] = defaultdict(list)
+        self._conversations: dict[str, Conversation] = {}
+        self._messages: dict[str, ConversationMessage] = {}
+        self._feedback: dict[str, MessageFeedback] = {}
 
     async def create_workspace(self, name: str, owner_id: str) -> Workspace:
         """Persist a workspace and its creator as owner.
@@ -217,6 +221,117 @@ class InMemoryRepository:
         self._documents.pop(document_id, None)
         self._chunks.pop(document_id, None)
         return True
+
+    async def create_conversation(self, workspace_id: str, user_id: str, title: str) -> Conversation:
+        """Create an empty conversation within a workspace.
+
+        Args:
+            workspace_id: Owning workspace identifier.
+            user_id: Identity that owns the conversation.
+            title: Initial conversation title.
+
+        Returns:
+            Newly created conversation record.
+        """
+        now = datetime.now(timezone.utc)
+        conversation = Conversation(id=str(uuid4()), workspace_id=workspace_id, user_id=user_id, title=title.strip() or "New conversation", created_at=now, updated_at=now)
+        self._conversations[conversation.id] = conversation
+        return conversation
+
+    async def get_conversation(self, conversation_id: str, workspace_id: str, user_id: str) -> Conversation | None:
+        """Find a conversation only for its workspace owner.
+
+        Args:
+            conversation_id: Conversation identifier.
+            workspace_id: Expected workspace identifier.
+            user_id: Expected conversation owner.
+
+        Returns:
+            Conversation when it is visible, otherwise None.
+        """
+        conversation = self._conversations.get(conversation_id)
+        return conversation if conversation and conversation.workspace_id == workspace_id and conversation.user_id == user_id else None
+
+    async def list_conversations(self, workspace_id: str, user_id: str) -> list[Conversation]:
+        """List a user's conversations in recent activity order.
+
+        Args:
+            workspace_id: Authorized workspace identifier.
+            user_id: Requesting identity.
+
+        Returns:
+            Visible conversation records.
+        """
+        return sorted([item for item in self._conversations.values() if item.workspace_id == workspace_id and item.user_id == user_id], key=lambda item: item.updated_at, reverse=True)
+
+    async def add_message(self, conversation_id: str, role: str, content: str, citations: list[Citation]) -> ConversationMessage:
+        """Append a message and update its conversation timestamp.
+
+        Args:
+            conversation_id: Conversation identifier.
+            role: Serialized message author role.
+            content: Message content.
+            citations: Assistant source citations.
+
+        Returns:
+            Persisted message record.
+        """
+        now = datetime.now(timezone.utc)
+        message = ConversationMessage(id=str(uuid4()), conversation_id=conversation_id, role=MessageRole(role), content=content, citations=citations, created_at=now)
+        self._messages[message.id] = message
+        conversation = self._conversations[conversation_id]
+        self._conversations[conversation_id] = conversation.model_copy(update={"messages": [*conversation.messages, message], "updated_at": now})
+        return message
+
+    async def delete_conversation(self, conversation_id: str, workspace_id: str, user_id: str) -> bool:
+        """Delete an owned conversation and all of its messages.
+
+        Args:
+            conversation_id: Conversation identifier.
+            workspace_id: Authorized workspace identifier.
+            user_id: Requesting identity.
+
+        Returns:
+            True when a visible conversation was removed.
+        """
+        conversation = await self.get_conversation(conversation_id, workspace_id, user_id)
+        if conversation is None:
+            return False
+        self._conversations.pop(conversation_id, None)
+        for message in conversation.messages:
+            self._messages.pop(message.id, None)
+        return True
+
+    async def get_message(self, message_id: str, workspace_id: str) -> ConversationMessage | None:
+        """Find a message only if its conversation belongs to a workspace.
+
+        Args:
+            message_id: Message identifier.
+            workspace_id: Authorized workspace identifier.
+
+        Returns:
+            Message when workspace-scoped, otherwise None.
+        """
+        message = self._messages.get(message_id)
+        conversation = self._conversations.get(message.conversation_id) if message else None
+        return message if conversation and conversation.workspace_id == workspace_id else None
+
+    async def create_feedback(self, message_id: str, workspace_id: str, user_id: str, rating: int, comment: str | None) -> MessageFeedback:
+        """Persist feedback associated with an accessible assistant response.
+
+        Args:
+            message_id: Assistant message identifier.
+            workspace_id: Owning workspace identifier.
+            user_id: Feedback author identity.
+            rating: Positive or negative rating value.
+            comment: Optional feedback explanation.
+
+        Returns:
+            Persisted feedback record.
+        """
+        feedback = MessageFeedback(id=str(uuid4()), message_id=message_id, workspace_id=workspace_id, user_id=user_id, rating=rating, comment=comment, created_at=datetime.now(timezone.utc))
+        self._feedback[feedback.id] = feedback
+        return feedback
 
 
 repository = InMemoryRepository()

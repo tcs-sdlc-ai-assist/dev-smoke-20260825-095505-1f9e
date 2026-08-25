@@ -4,7 +4,10 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.core.config import get_settings
+from app.modules.conversation.router import router as conversation_router
 from app.modules.document.router import router as document_router
+from app.modules.feedback.router import router as feedback_router
+from app.modules.query.router import router as query_router
 from app.modules.workspace.router import router as workspace_router
 
 
@@ -35,6 +38,9 @@ def create_app() -> FastAPI:
 
     app.include_router(workspace_router)
     app.include_router(document_router)
+    app.include_router(conversation_router)
+    app.include_router(query_router)
+    app.include_router(feedback_router)
     return app
 
 

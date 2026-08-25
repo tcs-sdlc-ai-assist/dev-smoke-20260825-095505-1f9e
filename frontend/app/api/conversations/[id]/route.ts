@@ -1,0 +1,6 @@
+import { NextRequest, NextResponse } from "next/server";
+const upstreamBaseUrl = process.env.FASTAPI_INTERNAL_URL ?? "";
+type Context = { params: { id: string } };
+async function proxy(request: NextRequest, context: Context): Promise<NextResponse> { try { const upstream = await fetch(new URL(`/api/v1/conversations/${encodeURIComponent(context.params.id)}${request.nextUrl.search}`, upstreamBaseUrl), { method: request.method, headers: request.headers.get("x-user-id") ? { "x-user-id": request.headers.get("x-user-id")! } : {}, cache: "no-store" }); return new NextResponse(upstream.body, { status: upstream.status, headers: { "content-type": upstream.headers.get("content-type") ?? "application/json" } }); } catch { return NextResponse.json({ detail: "Conversation service is unavailable" }, { status: 502 }); } }
+export async function GET(request: NextRequest, context: Context): Promise<NextResponse> { return proxy(request, context); }
+export async function DELETE(request: NextRequest, context: Context): Promise<NextResponse> { return proxy(request, context); }

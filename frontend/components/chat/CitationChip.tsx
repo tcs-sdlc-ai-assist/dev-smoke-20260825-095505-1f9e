@@ -1,0 +1,2 @@
+import type { Citation } from "@/types/conversation";
+export function CitationChip({ citation, onSelect }: { citation: Citation; onSelect: (citation: Citation) => void }): JSX.Element { return <button className="citationChip" type="button" onClick={() => onSelect(citation)}>Source: {citation.document_name}</button>; }

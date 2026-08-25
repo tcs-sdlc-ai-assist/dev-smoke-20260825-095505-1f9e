@@ -1,0 +1,4 @@
+export type Citation = { document_id: string; document_name: string; chunk_id: string; excerpt: string };
+export type Message = { id: string; conversation_id: string; role: "user" | "assistant"; content: string; citations: Citation[]; created_at: string };
+export type Conversation = { id: string; workspace_id: string; user_id: string; title: string; created_at: string; updated_at: string; messages: Message[] };
+export type StreamEvent = { event: "token"; data: { text: string } } | { event: "citations"; data: { items: Citation[] } } | { event: "done"; data: { conversation_id: string; message_id: string } };

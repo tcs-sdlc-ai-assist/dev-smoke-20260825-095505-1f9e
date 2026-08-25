@@ -1,0 +1,2 @@
+import type { Citation } from "@/types/conversation";
+export function SourceViewerPanel({ citation }: { citation: Citation | null }): JSX.Element { return <aside className="sourcePanel" aria-live="polite"><h2>Source viewer</h2>{citation ? <><p className="eyebrow">{citation.document_name}</p><p>{citation.excerpt}</p></> : <p className="muted">Select a citation to inspect its supporting excerpt.</p>}</aside>; }
